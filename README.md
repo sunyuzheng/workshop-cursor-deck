@@ -2,7 +2,7 @@
 
 Live deck: **[workshop-cursor-deck.ai-builders.space](https://workshop-cursor-deck.ai-builders.space/)**
 
-Prepared for the **Seattle (AI) Startup Summit** · Superlinear Academy · June 11, 2026
+Prepared for the **Seattle (AI) Startup Summit** · Superlinear Academy · April 1, 2026
 
 ---
 
@@ -82,7 +82,7 @@ Total human time to produce the deck: ~15 minutes.
 Taught by **Yuzheng Sun, PhD** (Founder · Meta / Amazon / Statsig / Tencent) and **Yan Wang, PhD** (Applied Scientist · yage.ai)
 
 - ⭐ 4.9 / 5.0 — 72 student reviews
-- Next cohort: **Apr 13–27, 2026**
+- Next cohort at the time of this workshop: **Apr 13–27, 2026**
 - Learn AI for 20 years, not 20 days
 
 > "The problem isn't AI. It's how you're using it."
